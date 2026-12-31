@@ -1,8 +1,6 @@
 trojan://0c075281-23c1-4e73-b52f-86e6991a537c@159.69.245.32:443?host=gp3ws.wqky.2ap.ks.10081.cc.cd&amp;path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;sni=gp3ws.wqky.2ap.ks.10081.cc.cd&amp;type=ws#%E2%98%83%EF%B8%8F96@oneclickvpnkeys
 trojan://0c075281-23c1-4e73-b52f-86e6991a537c@171.22.114.64:8443?host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&amp;path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc&amp;type=ws#%E2%98%83%EF%B8%8F69@oneclickvpnkeys
 trojan://0c075281-23c1-4e73-b52f-86e6991a537c@178.105.105.182:8443?host=k5acb.jtpy.bwj.8g.edush.ccwu.cc&amp;path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;sni=k5acb.jtpy.bwj.8g.edush.ccwu.cc&amp;type=ws#%E2%98%83%EF%B8%8F73@oneclickvpnkeys
-trojan://0c075281-23c1-4e73-b52f-86e6991a537c@91.228.155.198:443?host=a6lcn.d1pu.3vx.yg.250602.cc.cd&amp;path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;sni=a6lcn.d1pu.3vx.yg.250602.cc.cd&amp;type=ws#%E2%98%83%EF%B8%8F43@oneclickvpnkeys
-trojan://0c075281-23c1-4e73-b52f-86e6991a537c@91.228.155.198:8443?host=62edj.njxo.xha.6a.10081.cc.cd&amp;path=%2Fpg%2Fli8571-f86256e9bb5299f2&amp;sni=62edj.njxo.xha.6a.10081.cc.cd&amp;type=ws#%E2%98%83%EF%B8%8F40@oneclickvpnkeys
 trojan://3c4e10af98c30972@23.247.137.64:443?mode=gun&amp;security=tls&amp;fp=chrome&amp;type=grpc&amp;serviceName=db&amp;sni=n2.gladns.com#United%20State%20Nato
 trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?security=tls&amp;headerType=none&amp;type=tcp&amp;sni=www.nintendogames.net#Japan%20NTT%20Pc
 trojan://4ea1d07c-41c2-42b5-954d-414fee051856@df.xiguajiasu.xyz:46002#%F0%9F%87%A8%F0%9F%87%B3_CN_%E4%B8%AD%E5%9B%BD_15
@@ -27,7 +25,6 @@ trojan://eabf1999fefbb7d2@172.67.205.222:2087?alpn=http%2F1.1&ed=2560&eh=Sec-Web
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20254840
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20274043
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none&path=/#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20739689
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#%E2%98%83%EF%B8%8F8@oneclickvpnkeys
 trojan://humanity@104.18.35.86:443?path=%2Fassignment&amp;security=tls&amp;alpn=http%2F1.1&amp;fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&amp;insecure=0&amp;host=www.volumerOot.coM.&amp;type=ws&amp;allowInsecure=0&amp;sni=www.volumerOot.coM.#%40prrofile_purple%20%7C%20%F0%9D%97%99%F0%9D%97%AE%F0%9D%97%A6%F0%9D%97%A7%20%F0%9F%92%9A
 trojan://humanity@104.19.229.21:443?path=%2F%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20222104
 trojan://humanity@141.193.213.172:443?path=%2Fassignment&amp;security=tls&amp;insecure=0&amp;host=www.calmlunch.com&amp;ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&amp;type=ws&amp;allowInsecure=0&amp;sni=www.calmlunch.com#%40prrofile_purple%20%7C%20%F0%9D%97%99%F0%9D%97%AE%F0%9D%97%A6%F0%9D%97%A7%20%F0%9F%92%9A
